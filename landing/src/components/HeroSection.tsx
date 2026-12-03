@@ -73,12 +73,12 @@ export function HeroSection() {
           {t.hero.subhead}
         </p>
 
-        <div className='mt-8 flex items-center justify-center gap-4'>
+        <div className='mt-8 flex flex-wrap items-center justify-center gap-x-4 gap-y-3'>
           <a
             href={release.apkUrl ?? RELEASES_URL}
             target='_blank'
             rel='noreferrer'
-            className='inline-flex items-center gap-2 rounded-full bg-(--accent) px-6 py-2.5 text-sm font-medium text-(--accent-fg) transition-colors hover:bg-(--accent-hover)'
+            className='inline-flex flex-none items-center gap-2 whitespace-nowrap rounded-full bg-(--accent) px-6 py-2.5 text-sm font-medium text-(--accent-fg) transition-colors hover:bg-(--accent-hover)'
           >
             <Download className='h-4 w-4' />
             <span>{t.hero.download}</span>
@@ -89,7 +89,7 @@ export function HeroSection() {
             href={REPO_URL}
             target='_blank'
             rel='noreferrer'
-            className='inline-flex items-center gap-1 px-2 py-2 text-sm font-medium text-(--fg-secondary) transition-colors hover:text-(--fg-primary)'
+            className='inline-flex flex-none items-center gap-1 whitespace-nowrap px-2 py-2 text-sm font-medium text-(--fg-secondary) transition-colors hover:text-(--fg-primary)'
           >
             <span>{t.hero.github}</span>
             <ArrowUpRight className='h-3.5 w-3.5' />
