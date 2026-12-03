@@ -4,6 +4,10 @@ import { useHorizontalSwiper } from '@/hooks/useHorizontalSwiper';
 import { assetUrl } from '@/lib/assets';
 import { useLandingStore } from '@/store/landingStore';
 
+// Native dimensions of public/images/screenshots/*.png; the attributes reserve the box before decode.
+const SCREENSHOT_WIDTH = 540;
+const SCREENSHOT_HEIGHT = 1200;
+
 export function AppShowcase() {
   const { locale } = useLandingStore();
   const t = COPY[locale].showcase;
@@ -30,6 +34,8 @@ export function AppShowcase() {
                   <img
                     src={assetUrl(item.src)}
                     alt={item.label}
+                    width={SCREENSHOT_WIDTH}
+                    height={SCREENSHOT_HEIGHT}
                     loading='lazy'
                     className='block h-auto w-full object-cover'
                   />
